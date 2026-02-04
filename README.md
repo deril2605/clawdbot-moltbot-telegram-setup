@@ -59,3 +59,13 @@ First SSH login
 
 Works now
 ![tomorrow at 9 to email X-](Attachments/11CFE0CE-6EF9-4A4C-970C-549FA58D975A.png)
+
+## Install a Skill from ClawdHub
+Use ClawdHub to install a skill directly into your bot environment.
+
+- Open chat with your bot and share the ClawdHub skill URL.
+- Ask the bot to install the skill from ClawdHub.
+- Confirm the install output shows the installed skill name and location.
+- You can then use the skill in your follow-up prompts.
+
+![Install a skill from ClawdHub](Attachments/install-skill-from-clawhub.png)
